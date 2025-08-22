@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    }
+
+.signup-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 350px;
+    text-align: center;
+
+}
+
+.signup-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.signup-header h2 {
+    margin: 0;
+    color: #333;
+}
+
+.close-button {
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: #999;
+    cursor: pointer;
+}
+
+.signup-form input {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.password-field {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.password-field input {
+    width: calc(100% - 20px);
+    padding-right: 40px; /* Space for the toggle icon */
+}
+
+.password-toggle {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #999;
+}
+
+.sign-up-button {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 18px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.sign-up-button:hover {
+    background-color: #0056b3;
+}
+
+.login-link {
+    font-size: 14px;
+    margin-top: 20px;
+    color: #555;
+}
+
+.login-link a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.google-signup {
+    background-color: #db4437; /* Google red */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.google-signup:hover {
+    background-color: #c23321;
+}
+
+.google-signup::before {
+    content: 'G'; /* Simple 'G' for Google icon, can be replaced with an actual icon font */
+    font-weight: bold;
+    margin-right: 10px;
+}
+</style>
+<body>
+    <div class="signup-container">
+        <div class="signup-header">
+            <h2>Sign up</h2>
+            <button class="close-button">X</button>
+        </div>
+        <form class="signup-form">
+            <input type="text" placeholder="First name" required>
+            <input type="text" placeholder="Last name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="date" placeholder="Birth date">
+            <input type="tel" placeholder="Phone number">
+            <div class="password-field">
+                <input type="password" placeholder="Password" required>
+                <span class="password-toggle"></span>
+            </div>
+            <div class="password-field">
+                <input type="password" placeholder="Confirm password" required>
+                <span class="password-toggle"></span>
+            </div>
+            <button type="submit" class="sign-up-button">Sign Up</button>
+        </form>
+        <p class="login-link">Already have an account? <a href="#">Log in</a></p>
+        <button class="google-signup">G Sign up with Google</button>
+    </div>
+</body>
+</html>

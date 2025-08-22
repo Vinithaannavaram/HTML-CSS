@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spring Flowers School</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="SpringSchool.css">
+</head>
+<body>
+
+  <header>
+    <h1> Spring Flowers School</h1>
+    <p>Welcome to Student Management Application</p>
+  </header>
+
+  <!-- MENU -->
+  <nav class="menu">
+    <button class="btn btn-primary" onclick="showSection('profile')">Student Profile</button>
+    <button class="btn btn-success" onclick="showSection('timetable')">Time Table</button>
+  </nav>
+
+  <!-- STUDENT PROFILE -->
+  <div id="profile" class="content active">
+    <div class="card p-3 shadow">
+      <h3>👩 Student Profile</h3>
+      <p><strong>Name:</strong> Vinitha Annavaram</p>
+      <p><strong>Class:</strong> 10th A</p>
+      <p><strong>Roll No:</strong>23</p>
+    </div>
+  </div>
+
+  <!-- TIME TABLE -->
+  <div id="timetable" class="content">
+    <div class="card p-3 shadow">
+      <h3>📅 Weekly Time Table</h3>
+      <div class="table-responsive timetable">
+        <table class="table table-bordered table-hover text-center">
+          <thead class="table-dark">
+            <tr>
+              <th>Day</th>
+              <th>1st Period</th>
+              <th>2nd Period</th>
+              <th>3rd Period</th>
+              <th>4th Period</th>
+              <th>5th Period</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Monday</td>
+              <td>Math</td>
+              <td>Science</td>
+              <td>English</td>
+              <td>History</td>
+              <td>Sports</td>
+            </tr>
+            <tr>
+              <td>Tuesday</td>
+              <td>Science</td>
+              <td>Math</td>
+              <td>Computer</td>
+              <td>English</td>
+              <td>Art</td>
+            </tr>
+            <tr>
+              <td>Wednesday</td>
+              <td>History</td>
+              <td>Math</td>
+              <td>Science</td>
+              <td>English</td>
+              <td>Sports</td>
+            </tr>
+            <tr>
+              <td>Thursday</td>
+              <td>Math</td>
+              <td>Science</td>
+              <td>English</td>
+              <td>Computer</td>
+              <td>Music</td>
+            </tr>
+            <tr>
+              <td>Friday</td>
+              <td>Science</td>
+              <td>Math</td>
+              <td>English</td>
+              <td>History</td>
+              <td>Sports</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script -->
+  <script>
+    function showSection(sectionId) {
+      document.querySelectorAll('.content').forEach(sec => sec.classList.remove('active'));
+      document.getElementById(sectionId).classList.add('active');
+    }
+  </script>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

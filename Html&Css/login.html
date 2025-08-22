@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(to  bottom, #FF69B4, #0000FF); 
+    margin: 0;
+}
+
+.login-container {
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 350px;
+}
+
+h1 {
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group input {
+    width: calc(100% - 20px);
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.remember-me {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.login-button {
+    background-color: #e91e63; /* Pink color */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+}
+
+.social-login {
+    margin-top: 30px;
+}
+
+.social-buttons button {
+    background-color: #3b5998; /* Facebook blue */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.social-buttons .google-button {
+    background-color: #dd4b39; /* Google red */
+}
+
+.signup-link {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.signup-link a {
+    color: #e91e63;
+    text-decoration: none;
+}
+</style>
+<body>
+    <div class="login-container">
+        <h1>LOGIN</h1>
+        <form>
+            <div class="input-group">
+                <input type="email" placeholder="Email" required>
+            </div>
+            <div class="input-group">
+                <input type="password" placeholder="Password" required>
+            </div>
+            <div class="remember-me">
+                <input type="checkbox" id="remember">
+                <label for="remember">Remember me</label>
+            </div>
+            <button type="submit" class="login-button">LOGIN</button>
+        </form>
+        <div class="social-login">
+            <p>Or login with</p>
+            <div class="social-buttons">
+                <button class="facebook-button">Facebook</button>
+                <button class="google-button">G Google</button>
+            </div>
+        </div>
+        <p class="signup-link">Not a member? <a href=" Signup.html">Sign up now.</a></p>
+    </div>
+</body>
+</html>
